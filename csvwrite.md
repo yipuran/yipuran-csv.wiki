@@ -28,8 +28,9 @@ list を **org.yipuran.csv.CsvCreator** の Supplier とする。
 ```java
 CsvCreator c = ()->()->list;
 ```
+
 または、list のストリームを指定するなら String[] なので、
-``java
+```java
 CsvwriteArrayStream c = ()->()->list.stream();
 ```
 
