@@ -1,4 +1,5 @@
 # yipuran-csv Wiki
+yipuran-csv は、[yipuran-core](https://github.com/yipuran/yipuran-core) から分岐したプロジェクトです。
 
 # CSV読込み
 **org.yipuran.csv.Csvprocess を使用する**
