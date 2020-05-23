@@ -21,14 +21,18 @@ CSV生成対象のString配列のリスト、Stringリストのリストすな�
 
 ## CsvCreator 使用１行を表すString[] →　リストを用意
 
-
 ```java
 List<String[]> list = new ArrayList<>();
 ```
-List を **org.yipuran.csv.CsvCreator** の Supplier とする。
+list を **org.yipuran.csv.CsvCreator** の Supplier とする。
 ```java
 CsvCreator c = ()->()->list;
 ```
+または、list のストリームを指定するなら String[] なので、
+``java
+CsvwriteArrayStream c = ()->()->list.stream();
+```
+
 ### 出力実行
 ```java
 try(OutputStream out = new FileOutputStream("sample.csv")){
