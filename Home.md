@@ -30,7 +30,7 @@ process.read(new InputStreamReader(in, StandardCharsets.UTF_8)
    // p = １行の List<String>
 });
 ```
-**<span style="color: #cc0000">BOM付きＣＳＶ読込みは特別な処理をしなくても、CsvProcess は読込み可能である</span>**
+<h2><span style="color: #cc0000">BOM付きＣＳＶ読込みは特別な処理をしなくても、CsvProcess は読込み可能である</span></h2>
 
 
 ## ＣＳＶヘッダ無し読込み：readNoheaderメソッド

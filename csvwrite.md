@@ -18,7 +18,9 @@ CSV生成対象のString配列のリスト、Stringリストのリストすな�
 |default public void createBomUTF8WithDblQuot(OutputStream out)| BOM付きUTF-8ダブルクォート括り ＣＳＶ出力|
 
 
-##　CsvCreator 使用 １行を表すString[] →　リストを用意
+
+## CsvCreator 使用１行を表すString[] →　リストを用意
+
 
 ```java
 List<String[]> list = new ArrayList<>();
