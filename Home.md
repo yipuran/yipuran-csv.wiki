@@ -160,7 +160,7 @@ Csvprocess c = new Csvprocess(true);
 
 false を指定するのは、デフォルトコンストラクタを呼ぶのと同じ
 
-
+## [CSV読込み例外捕捉](ProcessingException)
 ---
 ## [ＣＳＶ書込み](csvwrite)
 ## [その他ユーティリティ](util)
