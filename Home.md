@@ -8,7 +8,7 @@ yipuran-csv は、[yipuran-core](https://github.com/yipuran/yipuran-core) から
 - ヘッダ行読込み Consumerは、 １行を List&lt;String&gt; で、CSV行読込み BiConsumer の行番号は、１始まりで、１行分は、List&lt;String&gt; 読込む。
 - ヘッダ行の各列をキーとして１行について Map<String, String>で読込む方法もある。
 
-<h2><span style="color: #cc0000">UTF-8　BOM付きＣＳＶ読込みは特別な処理をしなくても、CsvProcess は読込み可能である</span></h2>
+<h2><span style="color: #cc0000">UTF-8　BOM付きＣＳＶ読込みは特別な処理をしなくても、Csvprocess は読込み可能である</span></h2>
 
 
 ## SJIS の CSV　(文字セットを指定)
