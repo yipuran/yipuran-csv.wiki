@@ -17,7 +17,7 @@ yipuran-csv は、[yipuran-core](https://github.com/yipuran/yipuran-core) から
 ## SJIS の CSV　(文字セットを指定)
 ```java
 Csvprocess  process = new Csvprocess();
-processor.read(new InputStreamReader(in, Charset.forName("MS932"))
+process.read(new InputStreamReader(in, Charset.forName("MS932"))
 , h->{
 　　// ｈ= List<String> ヘッダ行
 }, (i, p)->{
@@ -28,7 +28,7 @@ processor.read(new InputStreamReader(in, Charset.forName("MS932"))
 InputStream で実行する場合、
 ```java
 Csvprocess  process = new Csvprocess();
-processor.read(inputstream, Charset.forName("MS932")
+process.read(inputstream, Charset.forName("MS932")
 , h->{
 　　// ｈ= List<String> ヘッダ行
 }, (i, p)->{
@@ -99,7 +99,7 @@ process.readNoheader(inputstream, StandardCharsets.UTF_8, (n, p)->{
 ### SJIS の CSV
 ```java
 Csvprocess  process = new Csvprocess();
-process.read(new InputStreamReader(in, Charset.forName("MS932")), (n, ｍ)->{
+process.read(new InputStreamReader(in, Charset.forName("MS932")), (n, m)->{
     // n = 行番号（１始まり、ヘッダを除くため）
     // m = １行の Map<String, String>
     m.entrySet().stream().forEach(e->{
@@ -111,7 +111,7 @@ process.read(new InputStreamReader(in, Charset.forName("MS932")), (n, ｍ)->{
 InputStream で実行する場合、
 ```java
 Csvprocess  process = new Csvprocess();
-process.read(inputStream, Charset.forName("MS932"), (n, ｍ)->{
+process.read(inputStream, Charset.forName("MS932"), (n, m)->{
     // n = 行番号（１始まり、ヘッダを除くため）
     // m = １行の Map<String, String>
     m.entrySet().stream().forEach(e->{
